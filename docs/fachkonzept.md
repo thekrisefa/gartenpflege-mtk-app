@@ -31,7 +31,11 @@ Angeboten werden Gartenpflegeleistungen, für die kein Meisterbrief nötig ist. 
 | --- | --- | --- | --- |
 | Heckenschnitt | pro m² oder lfd. Meter [OFFEN] | [OFFEN] | Höhe, Verwilderung, Grünschnitt-Entsorgung |
 | Rasenmähen | pro m² | [OFFEN] | Zustand, Häufigkeit |
+| Laubbeseitigung | pro m² [OFFEN] | [OFFEN] | Laubmenge (wenig, mittel, sehr viel) |
+| Unkrautentfernung | [OFFEN] | [OFFEN] | [OFFEN] |
 | Weitere Leistungen (Liste kommt von Anton) | [OFFEN] | [OFFEN] | [OFFEN] |
+
+Die Entsorgung des Grünschnitts ist eine eigene Zusatzleistung: wahlweise nur Abholung oder Leistung plus Entsorgung zusammen.
 
 - [OFFEN] Vollständige Leistungsliste
 - [OFFEN] Zuschläge (Höhe, Entsorgung, Anfahrt) und Mindestauftragswert
