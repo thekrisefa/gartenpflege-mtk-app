@@ -1,4 +1,4 @@
-# Gartenpflege-App – Fachkonzept (Entwurf v0.1)
+# Gartenpflege-App – Fachkonzept (Entwurf v0.2)
 
 Stand: 14.11.2026. Entwurf von Kristian, zur Abstimmung mit dem Gründerteam. Offene Fragen sind mit [OFFEN] markiert.
 
@@ -19,8 +19,9 @@ Zielgruppe: Besitzer von Häusern mit großen Grundstücken (viel Rasen, viel He
 
 Problem heute: Gartenpflegefirmen sind teuer und haben lange Vorlaufzeiten, weil sie ausgebucht sind.
 
-- [OFFEN] Einzugsgebiet: Welche Orte bzw. welcher Radius?
-- [OFFEN] Unterscheidet sich der Ablauf für Gewerbekunden (z. B. Rechnung statt Sofortzahlung, Rahmenverträge)?
+Einzugsgebiet: Eschborn, Schwalbach, Sulzbach, Bad Soden, Kelkheim, Königstein und Kronberg, eventuell auch Steinbach und Oberursel.
+
+Gewerbekunden werden in Version 1 zurückgestellt; die Details dazu kommen von Anton.
 
 ## 3. Leistungen und Preislogik
 
@@ -30,7 +31,7 @@ Angeboten werden Gartenpflegeleistungen, für die kein Meisterbrief nötig ist. 
 | --- | --- | --- | --- |
 | Heckenschnitt | pro m² oder lfd. Meter [OFFEN] | [OFFEN] | Höhe, Verwilderung, Grünschnitt-Entsorgung |
 | Rasenmähen | pro m² | [OFFEN] | Zustand, Häufigkeit |
-| Weitere Leistungen | [OFFEN] | [OFFEN] | [OFFEN] |
+| Weitere Leistungen (Liste kommt von Anton) | [OFFEN] | [OFFEN] | [OFFEN] |
 
 - [OFFEN] Vollständige Leistungsliste
 - [OFFEN] Zuschläge (Höhe, Entsorgung, Anfahrt) und Mindestauftragswert
@@ -69,15 +70,15 @@ Angeboten werden Gartenpflegeleistungen, für die kein Meisterbrief nötig ist. 
 - Automatische Erkennung von Hecken und Flächen aus Luftbildern
 - Auswertung von Google Street View
 - Abo-Modelle [OFFEN], falls sie doch zentral sind
+- Eigener Ablauf für Gewerbekunden
 
 ## 7. Offene Fragen für die Sitzung mit dem Gründerteam
 
 1. Vollständige Leistungsliste mit Preiseinheit und Preis
-2. Zuschläge, Mindestauftragswert, Einzugsgebiet
+2. Zuschläge, Mindestauftragswert
 3. Einmalig, wiederkehrend oder beides
-4. Ablauf für Gewerbekunden
-5. Freigabe der Preise: immer manuell oder automatisch
-6. Umgang mit Mehraufwand vor Ort und Stornierungen
-7. Kundenkonto ja oder nein
-8. Terminplanung und Rechnungsstellung
-9. Vorhandene Designs: Welche Screens gibt es schon?
+4. Freigabe der Preise: immer manuell oder automatisch
+5. Umgang mit Mehraufwand vor Ort und Stornierungen
+6. Kundenkonto ja oder nein
+7. Terminplanung und Rechnungsstellung
+8. Vorhandene Designs: Welche Screens gibt es schon?
