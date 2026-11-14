@@ -1,4 +1,4 @@
-# Gartenpflege-App – Fachkonzept (Entwurf v0.2)
+# Gartenpflege-App – Fachkonzept (Entwurf v0.3)
 
 Stand: 14.11.2026. Entwurf von Kristian, zur Abstimmung mit dem Gründerteam. Offene Fragen sind mit [OFFEN] markiert.
 
@@ -50,15 +50,22 @@ Die Entsorgung des Grünschnitts ist eine eigene Zusatzleistung: wahlweise nur A
 5. Kunde lädt Fotos hoch. Eine KI schätzt daraus Zustand und Aufwand (z. B. Heckenhöhe, Verwilderung) und füllt die Preisparameter vor.
 6. Kunde prüft und korrigiert die Werte und sieht den Preis sofort.
 7. Kunde wählt einen freien Termin.
-8. Kunde bezahlt per Apple Pay, Karte oder Vorauskasse.
-9. Das Team bestätigt den Auftrag; der Preis wird verbindlich. [OFFEN] Bestätigung immer manuell oder ab einer Grenze automatisch?
-10. Kunde erhält Bestätigung und Erinnerung vor dem Termin.
+8. Erst jetzt, vor dem Bezahlen, wählt der Kunde zwischen „Anmelden oder Registrieren“ und „Weiter als Gast“. Alle vorherigen Schritte liefen ohne Anmeldung. Als Gast gibt der Kunde E-Mail, Telefonnummer und Adresse an.
+9. Kunde bezahlt per Apple Pay, Karte oder Vorauskasse.
+10. Das Team bestätigt den Auftrag; der Preis wird verbindlich. [OFFEN] Bestätigung immer manuell oder ab einer Grenze automatisch?
+11. Kunde erhält Bestätigung und Erinnerung vor dem Termin. Ein Gast kann auf der Bestätigungsseite mit einem Klick ein Passwort setzen; seine Buchung wird dann über die E-Mail-Adresse mit dem neuen Konto verknüpft. Gäste erhalten zusätzlich per E-Mail einen Link, um ihre Buchung anzusehen oder zu stornieren.
 
 - [OFFEN] Was passiert, wenn vor Ort mehr Arbeit ist als angegeben (Nachberechnung, Erstattung)?
 - [OFFEN] Stornierungsregeln
-- [OFFEN] Braucht der Kunde ein Konto oder reicht E-Mail und Telefonnummer?
 
-## 5. Sicht des Teams (Version 1)
+## 5. Kundenkonto
+
+- Registrierung und Anmeldung
+- Angemeldet bleiben auf dem eigenen Gerät
+- Gespeicherte Adresse und Gartenflächen für Folgebuchungen
+- Übersicht der eigenen Buchungen mit Status
+
+## 6. Sicht des Teams (Version 1)
 
 - Übersicht neuer Buchungen mit Karte, Fotos und KI-Schätzung
 - Preis prüfen, anpassen und freigeben
@@ -68,21 +75,10 @@ Die Entsorgung des Grünschnitts ist eine eigene Zusatzleistung: wahlweise nur A
 - [OFFEN] Wer pflegt die Verfügbarkeiten, und wie werden Termine zwischen den beiden aufgeteilt?
 - [OFFEN] Rechnungen: Aus der App heraus oder über ein bestehendes Programm?
 
-## 6. Bewusst nicht in Version 1
+## 7. Bewusst nicht in Version 1
 
 - Native App im App Store (zunächst Web-App)
 - Automatische Erkennung von Hecken und Flächen aus Luftbildern
 - Auswertung von Google Street View
 - Abo-Modelle [OFFEN], falls sie doch zentral sind
 - Eigener Ablauf für Gewerbekunden
-
-## 7. Offene Fragen für die Sitzung mit dem Gründerteam
-
-1. Vollständige Leistungsliste mit Preiseinheit und Preis
-2. Zuschläge, Mindestauftragswert
-3. Einmalig, wiederkehrend oder beides
-4. Freigabe der Preise: immer manuell oder automatisch
-5. Umgang mit Mehraufwand vor Ort und Stornierungen
-6. Kundenkonto ja oder nein
-7. Terminplanung und Rechnungsstellung
-8. Vorhandene Designs: Welche Screens gibt es schon?
