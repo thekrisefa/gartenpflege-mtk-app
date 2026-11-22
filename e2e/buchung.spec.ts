@@ -64,7 +64,7 @@ test("Buchung: Heckenschnitt und Laub bis zur Übersicht", async ({ page }) => {
   await expect(gesamt.getByTestId("duration")).toHaveText("4 Std.");
 
   await page.getByRole("button", { name: "Weiter zum Termin" }).click();
-  await expect(page.getByRole("heading", { level: 1, name: "Terminwahl folgt" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Wann soll es losgehen?" })).toBeVisible();
 });
 
 test("Adresse außerhalb des Einzugsgebiets zeigt den Hinweis", async ({ page }) => {
