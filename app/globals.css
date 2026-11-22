@@ -1,24 +1,30 @@
 @import "tailwindcss";
 
+@theme {
+  --color-accent: #2e6b3f;
+  --color-accent-dark: #235432;
+  --color-accent-soft: #eaf3ec;
+  --color-ink: #1b2420;
+  --color-muted: #4b5a52;
+  --color-line: #d5ddd7;
+  --color-surface: #f5f7f4;
+  --color-danger: #a32121;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  color-scheme: light;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background: var(--color-surface);
+  color: var(--color-ink);
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Gut sichtbarer Fokus für alle bedienbaren Elemente. */
+:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
 }
