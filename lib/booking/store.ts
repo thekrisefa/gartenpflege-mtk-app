@@ -11,8 +11,18 @@ import {
   upsertBereich,
   upsertHecke,
 } from "./state";
-import { loadState, saveState } from "./storage";
-import type { Address, BereichDraft, BookingState, HeckeDraft, LaubDraft, PhotoEntry, PhotoMap, RasenDraft } from "./types";
+import { clearState, loadState, saveState } from "./storage";
+import type {
+  Address,
+  BereichDraft,
+  BookingState,
+  ContactDraft,
+  HeckeDraft,
+  LaubDraft,
+  PhotoEntry,
+  PhotoMap,
+  RasenDraft,
+} from "./types";
 
 /**
  * Zustand der Buchung im Browser. Angaben werden bei jeder Änderung im localStorage
@@ -122,6 +132,20 @@ export const bookingActions = {
   },
   setInfos(infos: string): void {
     updateState((s) => ({ ...s, infos }));
+  },
+  setTermin(termin: string): void {
+    updateState((s) => ({ ...s, termin }));
+  },
+  setContact(contact: ContactDraft): void {
+    updateState((s) => ({ ...s, contact }));
+  },
+  /** Leert den Zwischenstand im Browser nach erfolgreichem Absenden (Angaben, Termin, Kontakt, Fotos). */
+  reset(): void {
+    init();
+    for (const entries of Object.values(snapshot.photos)) revoke(entries);
+    clearState();
+    snapshot = { hydrated: true, state: defaultState(), photos: {} };
+    emit();
   },
   /** Gibt Vorschauen von Fotos frei, die in einem abgebrochenen Formular neu hinzukamen. */
   discardUnsavedPhotos(key: string, local: readonly PhotoEntry[]): void {

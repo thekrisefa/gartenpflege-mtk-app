@@ -52,6 +52,13 @@ export interface BereichDraft {
   bewuchs: Bewuchs | "";
 }
 
+/** Kontaktdaten der Gastbuchung (FK 11). */
+export interface ContactDraft {
+  name: string;
+  email: string;
+  telefon: string;
+}
+
 /** Zwischenstand der Buchung. Wird (ohne Fotos) im localStorage gespeichert. */
 export interface BookingState {
   version: 1;
@@ -62,6 +69,9 @@ export interface BookingState {
   unkraut: BereichDraft[];
   premium: boolean;
   infos: string;
+  /** Gewählter Tag als "JJJJ-MM-TT" (FK 5, nur der Tag), "" solange keiner gewählt ist. */
+  termin: string;
+  contact: ContactDraft;
 }
 
 /** Ein Foto, das nur im Speicher des Browsers liegt (Upload folgt in Paket 6). */

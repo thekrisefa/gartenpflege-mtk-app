@@ -75,6 +75,7 @@ export function sanitizeState(raw: unknown): BookingState {
   const base = defaultState();
   if (!isRecord(raw) || raw.version !== 1) return base;
   const address = isRecord(raw.address) ? raw.address : {};
+  const contact = isRecord(raw.contact) ? raw.contact : {};
   return {
     version: 1,
     address: { strasse: str(address.strasse, 200), plz: str(address.plz, 10), ort: str(address.ort, 100) },
@@ -92,6 +93,12 @@ export function sanitizeState(raw: unknown): BookingState {
       .filter((b): b is BereichDraft => b !== null),
     premium: raw.premium === true,
     infos: str(raw.infos, 2000),
+    termin: typeof raw.termin === "string" && /^\d{4}-\d{2}-\d{2}$/.test(raw.termin) ? raw.termin : "",
+    contact: {
+      name: str(contact.name, 100),
+      email: str(contact.email, 254),
+      telefon: str(contact.telefon, 30),
+    },
   };
 }
 

@@ -41,6 +41,8 @@ export function defaultState(): BookingState {
     unkraut: [],
     premium: false,
     infos: "",
+    termin: "",
+    contact: { name: "", email: "", telefon: "" },
   };
 }
 

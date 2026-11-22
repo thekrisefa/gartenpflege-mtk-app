@@ -219,3 +219,20 @@ describe("Anzeige", () => {
     expect(formatDuration(240)).toBe("4 Std.");
   });
 });
+
+describe("Zwischenstand: Termin und Kontakt", () => {
+  it("übernimmt Termin und Kontaktdaten, verwirft ungültige Werte", () => {
+    const ok = sanitizeState({
+      version: 1,
+      termin: "2026-11-25",
+      contact: { name: "Max", email: "max@example.com", telefon: "0123456" },
+    });
+    expect(ok.termin).toBe("2026-11-25");
+    expect(ok.contact).toEqual({ name: "Max", email: "max@example.com", telefon: "0123456" });
+    const bad = sanitizeState({ version: 1, termin: "morgen", contact: "x" });
+    expect(bad.termin).toBe("");
+    expect(bad.contact).toEqual({ name: "", email: "", telefon: "" });
+    // Alte Zwischenstände ohne diese Felder bleiben gültig.
+    expect(sanitizeState({ version: 1 }).termin).toBe("");
+  });
+});
