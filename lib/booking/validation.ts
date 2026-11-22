@@ -6,7 +6,7 @@ import type { Address, BereichDraft, BookingState, HeckeDraft, LaubDraft, RasenD
 
 export type FieldErrors<K extends string> = Partial<Record<K, string>>;
 
-const FOTO_PFLICHT = "Bitte füge mindestens ein Foto hinzu.";
+const FOTO_PFLICHT = "Bitte fügen Sie mindestens ein Foto hinzu.";
 
 function checkNumber(text: string, message: string): string | undefined {
   const value = parseDecimal(text);
@@ -26,9 +26,9 @@ export type AddressField = "strasse" | "plz" | "ort";
 
 export function validateAddress(address: Address): FieldErrors<AddressField> {
   const errors: FieldErrors<AddressField> = {};
-  if (address.strasse.trim() === "") errors.strasse = "Bitte gib Straße und Hausnummer ein.";
-  if (!isValidPlzFormat(address.plz)) errors.plz = "Bitte gib eine fünfstellige Postleitzahl ein.";
-  if (address.ort.trim() === "") errors.ort = "Bitte gib deinen Ort ein.";
+  if (address.strasse.trim() === "") errors.strasse = "Bitte geben Sie Straße und Hausnummer ein.";
+  if (!isValidPlzFormat(address.plz)) errors.plz = "Bitte geben Sie eine fünfstellige Postleitzahl ein.";
+  if (address.ort.trim() === "") errors.ort = "Bitte geben Sie Ihren Ort ein.";
   return errors;
 }
 
@@ -48,12 +48,12 @@ export type HeckeField =
 
 export function validateHecke(d: HeckeDraft, photoCount: number | null): FieldErrors<HeckeField> {
   return compact<HeckeField>({
-    laenge: checkNumber(d.laenge, "Bitte gib die Länge in Metern ein (größer als 0)."),
-    hoehe: d.hoehe === "" ? "Bitte wähle die Höhe der Hecke aus." : undefined,
-    teile: d.teile.length === 0 ? "Bitte wähle mindestens einen Teil der Hecke aus." : undefined,
-    verwilderung: d.verwilderung === "" ? "Bitte wähle die Verwilderung aus." : undefined,
-    starkerRueckschnitt: d.starkerRueckschnitt === "" ? "Bitte wähle Ja oder Nein." : undefined,
-    erreichbarkeit: d.erreichbarkeit === "" ? "Bitte wähle die Erreichbarkeit aus." : undefined,
+    laenge: checkNumber(d.laenge, "Bitte geben Sie die Länge in Metern ein (größer als 0)."),
+    hoehe: d.hoehe === "" ? "Bitte wählen Sie die Höhe der Hecke aus." : undefined,
+    teile: d.teile.length === 0 ? "Bitte wählen Sie mindestens einen Teil der Hecke aus." : undefined,
+    verwilderung: d.verwilderung === "" ? "Bitte wählen Sie die Verwilderung aus." : undefined,
+    starkerRueckschnitt: d.starkerRueckschnitt === "" ? "Bitte wählen Sie Ja oder Nein." : undefined,
+    erreichbarkeit: d.erreichbarkeit === "" ? "Bitte wählen Sie die Erreichbarkeit aus." : undefined,
     fotos: checkPhotos(photoCount),
   });
 }
@@ -62,8 +62,8 @@ export type RasenField = "flaeche" | "zustand" | "fotos";
 
 export function validateRasen(d: RasenDraft, photoCount: number | null): FieldErrors<RasenField> {
   return compact<RasenField>({
-    flaeche: checkNumber(d.flaeche, "Bitte gib die Rasenfläche in m² ein (größer als 0)."),
-    zustand: d.zustand === "" ? "Bitte wähle den Zustand des Rasens aus." : undefined,
+    flaeche: checkNumber(d.flaeche, "Bitte geben Sie die Rasenfläche in m² ein (größer als 0)."),
+    zustand: d.zustand === "" ? "Bitte wählen Sie den Zustand des Rasens aus." : undefined,
     fotos: checkPhotos(photoCount),
   });
 }
@@ -72,8 +72,8 @@ export type LaubField = "flaeche" | "menge" | "fotos";
 
 export function validateLaub(d: LaubDraft, photoCount: number | null): FieldErrors<LaubField> {
   return compact<LaubField>({
-    flaeche: checkNumber(d.flaeche, "Bitte gib die Schwerpunktfläche in m² ein (größer als 0)."),
-    menge: d.menge === "" ? "Bitte wähle die Laubmenge aus." : undefined,
+    flaeche: checkNumber(d.flaeche, "Bitte geben Sie die Schwerpunktfläche in m² ein (größer als 0)."),
+    menge: d.menge === "" ? "Bitte wählen Sie die Laubmenge aus." : undefined,
     fotos: checkPhotos(photoCount),
   });
 }
@@ -83,10 +83,10 @@ export type BereichField = "untergrund" | "form" | "groesse" | "bewuchs" | "foto
 export function validateBereich(d: BereichDraft, photoCount: number | null): FieldErrors<BereichField> {
   const einheit = d.form === "kante" ? "in laufenden Metern" : "in m²";
   return compact<BereichField>({
-    untergrund: d.untergrund === "" ? "Bitte wähle den Untergrund aus." : undefined,
-    form: d.form === "" ? "Bitte wähle Fläche oder Kante aus." : undefined,
-    groesse: checkNumber(d.groesse, `Bitte gib die Größe ${einheit} ein (größer als 0).`),
-    bewuchs: d.bewuchs === "" ? "Bitte wähle den Bewuchs aus." : undefined,
+    untergrund: d.untergrund === "" ? "Bitte wählen Sie den Untergrund aus." : undefined,
+    form: d.form === "" ? "Bitte wählen Sie Fläche oder Kante aus." : undefined,
+    groesse: checkNumber(d.groesse, `Bitte geben Sie die Größe ${einheit} ein (größer als 0).`),
+    bewuchs: d.bewuchs === "" ? "Bitte wählen Sie den Bewuchs aus." : undefined,
     fotos: checkPhotos(photoCount),
   });
 }

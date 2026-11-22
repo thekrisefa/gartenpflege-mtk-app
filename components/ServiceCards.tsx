@@ -55,7 +55,7 @@ export function ServiceCards() {
               <span className="text-lg font-bold">Sonstige Leistung anfragen</span>
               <span className="rounded-full border border-zinc-500 px-3 py-1 text-sm font-semibold">Bald verfügbar</span>
             </span>
-            <span className="text-base">Alles, was nicht im Katalog steht. Du erhältst ein Angebot vom Team.</span>
+            <span className="text-base">Alles, was nicht im Katalog steht. Sie erhalten ein Angebot vom Team.</span>
           </div>
         </li>
       </ul>
@@ -65,7 +65,7 @@ export function ServiceCards() {
           Weiter zur Übersicht
         </Link>
       ) : (
-        <Callout>Wähle eine Leistung, um Preis und Dauer zu sehen.</Callout>
+        <Callout>Wählen Sie eine Leistung, um Preis und Dauer zu sehen.</Callout>
       )}
     </div>
   );

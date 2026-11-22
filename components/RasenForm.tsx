@@ -63,7 +63,7 @@ export function RasenForm() {
       <Group
         id="rasen-zustand"
         legend="Zustand des Rasens"
-        hint="Vergleiche mit den Bildern und wähle die passende Stufe."
+        hint="Vergleichen Sie mit den Bildern und wählen Sie die passende Stufe."
         error={shown("zustand")}
       >
         <ReferenceChoice

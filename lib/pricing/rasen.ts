@@ -51,7 +51,7 @@ function lookup(flaecheM2: number, config: PriceConfig, steps: string[]) {
 /** Rasenmähen nach Preis- und Dauerstaffel (FK 3.2.2). */
 export function calculateRasenmaehen(input: RasenInput, config: PriceConfig = prices): LeistungResult {
   assertPositive(input.flaecheM2, "Die Rasenfläche muss größer als 0 m² sein.");
-  assertOption(input.zustand, ["normal", "verwildert"], "Bitte wähle den Zustand des Rasens aus.");
+  assertOption(input.zustand, ["normal", "verwildert"], "Bitte wählen Sie den Zustand des Rasens aus.");
 
   const steps: string[] = [];
   const { price, minutes } = lookup(input.flaecheM2, config, steps);

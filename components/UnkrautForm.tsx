@@ -105,7 +105,7 @@ export function UnkrautForm({ initial, initialPhotos, isNew, others, onSave, onC
       <Group
         id="unkraut-bewuchs"
         legend="Bewuchs"
-        hint="Vergleiche mit den Bildern und wähle die passende Stufe."
+        hint="Vergleichen Sie mit den Bildern und wählen Sie die passende Stufe."
         error={shown("bewuchs")}
       >
         <ReferenceChoice

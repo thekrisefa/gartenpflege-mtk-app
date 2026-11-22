@@ -20,7 +20,7 @@ export function calculateUnkrautentfernung(
   config: PriceConfig = prices,
 ): LeistungResult {
   if (!bereiche || bereiche.length === 0) {
-    throw new PricingError("Bitte lege mindestens einen Bereich für die Unkrautentfernung an.");
+    throw new PricingError("Bitte legen Sie mindestens einen Bereich für die Unkrautentfernung an.");
   }
   const cfg = config.unkraut;
   const steps: string[] = [];
@@ -29,9 +29,9 @@ export function calculateUnkrautentfernung(
 
   bereiche.forEach((bereich, index) => {
     const nr = index + 1;
-    assertOption(bereich.untergrund, ["rasen", "pflaster", "lose_steine"], `Bereich ${nr}: Bitte wähle den Untergrund aus.`);
-    assertOption(bereich.form, ["flaeche", "kante"], `Bereich ${nr}: Bitte wähle aus, ob es eine Fläche oder eine Kante ist.`);
-    assertOption(bereich.bewuchs, ["wenig", "viel"], `Bereich ${nr}: Bitte wähle den Bewuchs aus.`);
+    assertOption(bereich.untergrund, ["rasen", "pflaster", "lose_steine"], `Bereich ${nr}: Bitte wählen Sie den Untergrund aus.`);
+    assertOption(bereich.form, ["flaeche", "kante"], `Bereich ${nr}: Bitte wählen Sie aus, ob es eine Fläche oder eine Kante ist.`);
+    assertOption(bereich.bewuchs, ["wenig", "viel"], `Bereich ${nr}: Bitte wählen Sie den Bewuchs aus.`);
     assertPositive(bereich.groesse, `Bereich ${nr}: Die Größe muss größer als 0 sein.`);
 
     const isFlaeche = bereich.form === "flaeche";

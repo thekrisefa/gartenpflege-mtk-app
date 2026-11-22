@@ -207,7 +207,7 @@ describe("Fotos", () => {
     const files = Array.from({ length: 4 }, (_, i) => ({ ...ok, name: `${i}.jpg` }));
     const r = selectPhotos(3, files);
     expect(r.accepted).toHaveLength(2);
-    expect(r.errors).toEqual(["Du kannst höchstens 5 Fotos hinzufügen."]);
+    expect(r.errors).toEqual(["Sie können höchstens 5 Fotos hinzufügen."]);
     expect(selectPhotos(0, files).errors).toEqual([]);
   });
 });

@@ -14,7 +14,7 @@ import type { LaubInput, LeistungResult } from "./types";
 /** Laubbeseitigung nach Schwerpunktfläche und Laubmenge (FK 3.2.3). */
 export function calculateLaubbeseitigung(input: LaubInput, config: PriceConfig = prices): LeistungResult {
   assertPositive(input.flaecheM2, "Die Fläche für die Laubbeseitigung muss größer als 0 m² sein.");
-  assertOption(input.menge, ["wenig", "viel"], "Bitte wähle die Laubmenge aus.");
+  assertOption(input.menge, ["wenig", "viel"], "Bitte wählen Sie die Laubmenge aus.");
 
   const cfg = config.laub;
   const steps: string[] = [];

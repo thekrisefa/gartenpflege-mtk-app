@@ -11,7 +11,7 @@ export default function Page() {
     <Shell step={4} back={{ href: "/uebersicht", label: "Zur Übersicht" }}>
       <h1 className="text-3xl font-bold tracking-tight">Terminwahl folgt</h1>
       <BookingGate>
-        <Callout>Hier wählst du bald deinen Termin. Deine Angaben bleiben gespeichert.</Callout>
+        <Callout>Hier wählen Sie bald Ihren Termin. Ihre Angaben bleiben gespeichert.</Callout>
       </BookingGate>
     </Shell>
   );

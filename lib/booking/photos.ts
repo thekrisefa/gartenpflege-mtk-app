@@ -54,6 +54,6 @@ export function selectPhotos<T extends FileLike>(
       accepted.push(file);
     }
   }
-  if (overLimit) errors.push(`Du kannst höchstens ${PHOTO_MAX_COUNT} Fotos hinzufügen.`);
+  if (overLimit) errors.push(`Sie können höchstens ${PHOTO_MAX_COUNT} Fotos hinzufügen.`);
   return { accepted, errors };
 }

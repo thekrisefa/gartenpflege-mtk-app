@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Übersicht | Gartenpflege MTK" };
 export default function Page() {
   return (
     <Shell step={3} back={{ href: "/leistung", label: "Zur Leistungsauswahl" }}>
-      <h1 className="text-3xl font-bold tracking-tight">Deine Übersicht</h1>
+      <h1 className="text-3xl font-bold tracking-tight">Ihre Übersicht</h1>
       <BookingGate>
         <Overview />
       </BookingGate>

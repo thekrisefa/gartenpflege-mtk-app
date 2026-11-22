@@ -27,7 +27,7 @@ export function calculateAuftrag(input: AuftragInput, config: PriceConfig = pric
   if (input.unkraut && input.unkraut.length > 0) leistungen.push(calculateUnkrautentfernung(input.unkraut, config));
 
   if (leistungen.length === 0) {
-    throw new PricingError("Bitte wähle mindestens eine Leistung aus.");
+    throw new PricingError("Bitte wählen Sie mindestens eine Leistung aus.");
   }
 
   const steps: string[] = leistungen.map(

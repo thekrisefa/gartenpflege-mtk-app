@@ -62,7 +62,7 @@ export function LaubForm() {
       <Group
         id="laub-menge"
         legend="Laubmenge"
-        hint="Vergleiche mit den Bildern und wähle die passende Stufe."
+        hint="Vergleichen Sie mit den Bildern und wählen Sie die passende Stufe."
         error={shown("menge")}
       >
         <ReferenceChoice

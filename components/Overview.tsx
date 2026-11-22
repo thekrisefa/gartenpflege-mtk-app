@@ -25,7 +25,7 @@ export function Overview() {
   if (imAuftrag.length === 0) {
     return (
       <div className="grid gap-4">
-        <Callout>Dein Auftrag ist noch leer. Wähle mindestens eine Leistung aus.</Callout>
+        <Callout>Ihr Auftrag ist noch leer. Wählen Sie mindestens eine Leistung aus.</Callout>
         <Link href="/leistung" className={buttonPrimary}>
           Leistung wählen
         </Link>
@@ -47,7 +47,7 @@ export function Overview() {
     <div className="grid gap-6">
       <section aria-labelledby="ueb-leistungen" className="grid gap-3">
         <h2 id="ueb-leistungen" className="text-xl font-bold">
-          Deine Leistungen
+          Ihre Leistungen
         </h2>
         <ul className="grid gap-3">
           {imAuftrag.map((art) => {
@@ -68,7 +68,7 @@ export function Overview() {
                 </div>
                 {incomplete.includes(art) ? (
                   <p className="mt-2 text-sm font-medium text-danger">
-                    Angaben oder Fotos fehlen. Bitte bearbeite die Leistung. Fotos werden nach dem Neuladen der Seite nicht
+                    Angaben oder Fotos fehlen. Bitte bearbeiten Sie die Leistung. Fotos werden nach dem Neuladen der Seite nicht
                     gespeichert.
                   </p>
                 ) : null}
@@ -120,12 +120,12 @@ export function Overview() {
 
       <fieldset className="grid gap-3">
         <legend className="mb-1 text-xl font-bold">Paket</legend>
-        <p className="text-sm text-muted">Du wählst einmal für den ganzen Auftrag.</p>
+        <p className="text-sm text-muted">Sie wählen einmal für den ganzen Auftrag.</p>
         <PackageOption
           checked={!state.premium}
           onSelect={() => actions.setPremium(false)}
           title="Basis"
-          text="Die Leistungen selbst. Grünschnitt, Laub und Abfall bleiben bei dir."
+          text="Die Leistungen selbst. Grünschnitt, Laub und Abfall bleiben bei Ihnen."
           price={basisPrice !== null ? `Gesamtpreis ${formatEuro(basisPrice)}` : undefined}
         />
         <PackageOption
@@ -176,7 +176,7 @@ export function Overview() {
       />
 
       {incomplete.length > 0 ? (
-        <Callout tone="warn">Bitte ergänze zuerst die fehlenden Angaben oder Fotos, dann geht es weiter.</Callout>
+        <Callout tone="warn">Bitte ergänzen Sie zuerst die fehlenden Angaben oder Fotos, dann geht es weiter.</Callout>
       ) : null}
 
       <button

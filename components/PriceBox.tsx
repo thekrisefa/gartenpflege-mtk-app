@@ -12,7 +12,7 @@ interface Priced {
 export function PriceBox({
   title,
   calc,
-  emptyText = "Sobald alle Angaben vollständig sind, siehst du hier Preis und Dauer.",
+  emptyText = "Sobald alle Angaben vollständig sind, sehen Sie hier Preis und Dauer.",
   totalLabel = "Preis",
   extra,
 }: {

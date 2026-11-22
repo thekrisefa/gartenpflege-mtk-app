@@ -157,7 +157,7 @@ export function MultiItemSection<T extends { id: string }>({
 
       <PriceBox title={totalTitle} calc={totalCalc} totalLabel="Preis" />
 
-      {missingPhotos ? <Callout tone="warn">Es fehlen Fotos. Ohne Fotos kannst du nicht weitergehen.</Callout> : null}
+      {missingPhotos ? <Callout tone="warn">Es fehlen Fotos. Ohne Fotos können Sie nicht weitergehen.</Callout> : null}
 
       <button
         type="button"

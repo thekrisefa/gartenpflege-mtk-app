@@ -27,7 +27,7 @@ export function BookingGate({ children }: { children: ReactNode }) {
   if (!isAddressAccepted(state.address)) {
     return (
       <div className="grid gap-4">
-        <Callout tone="warn">Bitte gib zuerst deine Adresse ein, damit wir prüfen können, ob wir bei dir arbeiten.</Callout>
+        <Callout tone="warn">Bitte geben Sie zuerst Ihre Adresse ein, damit wir prüfen können, ob wir bei Ihnen arbeiten.</Callout>
         <Link href="/" className={buttonPrimary}>
           Zur Adresseingabe
         </Link>

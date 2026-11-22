@@ -27,7 +27,7 @@ test("Buchung: Heckenschnitt und Laub bis zur Übersicht", async ({ page }) => {
   await adresseEingeben(page, "65760", "Eschborn");
   await page.getByRole("button", { name: "Weiter zur Leistungsauswahl" }).click();
 
-  await expect(page.getByRole("heading", { level: 1, name: "Welche Leistung möchtest du buchen?" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Welche Leistung möchten Sie buchen?" })).toBeVisible();
   // "Sonstige Leistung" ist sichtbar, aber noch nicht bedienbar.
   await expect(page.getByText("Sonstige Leistung anfragen")).toBeVisible();
   await expect(page.getByText("Bald verfügbar")).toBeVisible();
@@ -55,7 +55,7 @@ test("Buchung: Heckenschnitt und Laub bis zur Übersicht", async ({ page }) => {
   await page.getByRole("link", { name: "Nein, weiter zur Übersicht" }).click();
 
   // Übersicht
-  await expect(page.getByRole("heading", { level: 1, name: "Deine Übersicht" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Ihre Übersicht" })).toBeVisible();
   await expect(page.getByTestId("leistung-heckenschnitt").getByTestId("leistung-preis")).toHaveText("85,68 €");
   await expect(page.getByTestId("leistung-laubbeseitigung").getByTestId("leistung-preis")).toHaveText("150,00 €");
   await expect(page.getByRole("radio", { name: /^Basis/ })).toBeChecked();
@@ -81,7 +81,7 @@ test("Zwischenstand bleibt nach dem Neuladen, Fotos müssen erneut hinzugefügt 
   await expect(page.getByRole("button", { name: "Weiter zum Termin" })).toBeEnabled();
 
   await page.reload();
-  await expect(page.getByRole("heading", { level: 1, name: "Deine Übersicht" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Ihre Übersicht" })).toBeVisible();
   await expect(page.getByTestId("leistung-laubbeseitigung").getByTestId("leistung-preis")).toHaveText("150,00 €");
   await expect(page.getByText(/Angaben oder Fotos fehlen/)).toBeVisible();
   await expect(page.getByRole("button", { name: "Weiter zum Termin" })).toBeDisabled();
@@ -91,7 +91,7 @@ test("Zwischenstand bleibt nach dem Neuladen, Fotos müssen erneut hinzugefügt 
   await expect(page.getByLabel("Schwerpunktfläche in m²")).toHaveValue("300");
   await page.getByLabel("Fotos auswählen").setInputFiles(FOTO);
   await page.getByRole("button", { name: "Speichern und weiter" }).click();
-  await expect(page.getByRole("heading", { level: 1, name: "Deine Übersicht" })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 1, name: "Ihre Übersicht" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Weiter zum Termin" })).toBeEnabled();
 });
 
@@ -101,8 +101,8 @@ test("Pflichtangaben und Foto-Regeln", async ({ page }) => {
   await page.getByRole("link", { name: /^Rasenmähen/ }).click();
 
   await page.getByRole("button", { name: "Speichern und weiter" }).click();
-  await expect(page.getByText("Bitte gib die Rasenfläche in m² ein (größer als 0).")).toBeVisible();
-  await expect(page.getByText("Bitte füge mindestens ein Foto hinzu.")).toBeVisible();
+  await expect(page.getByText("Bitte geben Sie die Rasenfläche in m² ein (größer als 0).")).toBeVisible();
+  await expect(page.getByText("Bitte fügen Sie mindestens ein Foto hinzu.")).toBeVisible();
 
   // Nicht erlaubtes Format und zu große Datei werden abgelehnt.
   await page.getByLabel("Fotos auswählen").setInputFiles({

@@ -100,7 +100,7 @@ export function HeckeForm({ initial, initialPhotos, isNew, others, onSave, onCan
         />
       </Field>
 
-      <Group id="hecke-hoehe" legend="Höhe" hint="Wähle die Stufe, in der die Hecke hoch ist." error={shown("hoehe")}>
+      <Group id="hecke-hoehe" legend="Höhe" hint="Wählen Sie die Stufe, in der die Hecke hoch ist." error={shown("hoehe")}>
         <RadioList
           name="hecke-hoehe"
           options={HOEHEN_STUFEN}
@@ -112,7 +112,7 @@ export function HeckeForm({ initial, initialPhotos, isNew, others, onSave, onCan
       <Group
         id="hecke-teile"
         legend="Zu schneidende Teile"
-        hint="Eine Hecke hat drei Teile. Wähle alle, die geschnitten werden sollen."
+        hint="Eine Hecke hat drei Teile. Wählen Sie alle, die geschnitten werden sollen."
         error={shown("teile")}
       >
         <CheckboxList
@@ -126,7 +126,7 @@ export function HeckeForm({ initial, initialPhotos, isNew, others, onSave, onCan
       <Group
         id="hecke-verwilderung"
         legend="Verwilderung"
-        hint="Vergleiche mit den Bildern und wähle die passende Stufe."
+        hint="Vergleichen Sie mit den Bildern und wählen Sie die passende Stufe."
         error={shown("verwilderung")}
       >
         <ReferenceChoice

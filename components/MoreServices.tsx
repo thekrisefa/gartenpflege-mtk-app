@@ -34,7 +34,7 @@ export function MoreServices() {
         </section>
       ) : null}
 
-      {alleGewaehlt ? <Callout>Alle Leistungen sind schon im Auftrag. Du kannst sie in der Übersicht bearbeiten.</Callout> : null}
+      {alleGewaehlt ? <Callout>Alle Leistungen sind schon im Auftrag. Sie können sie in der Übersicht bearbeiten.</Callout> : null}
 
       <div className="grid gap-3">
         {alleGewaehlt ? (

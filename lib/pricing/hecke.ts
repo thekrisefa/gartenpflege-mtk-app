@@ -23,13 +23,13 @@ function validate(hecke: HeckeInput): HeckenTeil[] {
   assertPositive(hecke.laengeM, "Die Länge der Hecke muss größer als 0 sein.");
   assertPositive(hecke.hoeheM, "Die Höhe der Hecke muss größer als 0 sein.");
   if (!hecke.teile || hecke.teile.length === 0) {
-    throw new PricingError("Bitte wähle mindestens einen Teil der Hecke aus (Oberseite, Vorderseite oder Rückseite).");
+    throw new PricingError("Bitte wählen Sie mindestens einen Teil der Hecke aus (Oberseite, Vorderseite oder Rückseite).");
   }
   for (const teil of hecke.teile) {
     assertOption(teil, TEILE, "Unbekannter Teil der Hecke. Erlaubt sind Oberseite, Vorderseite und Rückseite.");
   }
-  assertOption(hecke.verwilderung, ["leicht", "mittel", "stark"], "Bitte wähle die Verwilderung der Hecke aus.");
-  assertOption(hecke.erreichbarkeit, ["gut", "eingeschraenkt"], "Bitte wähle die Erreichbarkeit der Hecke aus.");
+  assertOption(hecke.verwilderung, ["leicht", "mittel", "stark"], "Bitte wählen Sie die Verwilderung der Hecke aus.");
+  assertOption(hecke.erreichbarkeit, ["gut", "eingeschraenkt"], "Bitte wählen Sie die Erreichbarkeit der Hecke aus.");
   // Doppelte Teile zählen nur einmal.
   return TEILE.filter((t) => hecke.teile.includes(t));
 }
@@ -92,7 +92,7 @@ export function calculateHeckenschnitt(
   config: PriceConfig = prices,
 ): LeistungResult {
   if (!hecken || hecken.length === 0) {
-    throw new PricingError("Bitte lege mindestens eine Hecke an.");
+    throw new PricingError("Bitte legen Sie mindestens eine Hecke an.");
   }
   const steps: string[] = [];
   let sumCents = 0;
